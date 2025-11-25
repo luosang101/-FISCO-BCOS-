@@ -7,7 +7,6 @@
 ![Spring Boot](https://img.shields.io/badge/SpringBoot-2.7-green)
 
 > 毕业设计完整项目 · 真实上链验证 · 已通过学校验收  
-> （因学校保密要求，完整源码不公开，仅展示文档与运行效果）
 
 ## 项目亮点（可直接写进论文）
 
