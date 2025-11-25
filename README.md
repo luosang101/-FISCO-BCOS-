@@ -6,7 +6,7 @@
 ![Vue3](https://img.shields.io/badge/Vue-3.x-brightgreen)
 ![Spring Boot](https://img.shields.io/badge/SpringBoot-2.7-green)
 
-> 毕业设计完整项目 · 真实上链验证 · 已通过学校验收  
+> 毕业设计完整项目 · 真实上链验证 
 
 ## 项目亮点（可直接写进论文）
 
@@ -25,3 +25,7 @@
 | 数据库 | MySQL 8.0                             |
 | 区块链 | FISCO BCOS 2.9 + Solidity            |
 
+
+## 区块链真实上链记录
+交易哈希: 0x1745c557bc18cf5bec6126f1170ef8d58a9f04249f31320cfec516b5d05637f2
+合约地址: 0xf9c79920cb404c3e1b268358e15143fc5d4b6023
